@@ -6,7 +6,7 @@
     "email": "ankitgaur3@acm.org",
     "phone": "+91-9740465237",
     "website": "https://www.linkedin.com/in/ankitgaur/",
-    "summary": "SDET/QA engineer with over 12 years' experience in Networking, Web Security, Network Security and Media Streaming domain. B.E (Hons.) Electronics and Instrumentation, BITS Pilani, 2008. CCNA (2011) Certified. AWS Solution Architect Associate (2019) Certified",
+    "summary": "SMTS Systest Engineer at AMD Pensando (SDN & Services). Deep expertise in SONiC SSDK (Leni/Rudra Pipeline), GPU Operator validation, DPU infrastructure, scale automation, and system test leadership. 18+ years across networking security, media streaming, distributed storage, and modern AI/ML infra. On path to AMD Fellow with visible artifacts (gpu-operator-qa, iExpo talks, root-cause analyses). ACM Member.",
     "location": {
       "address": "",
       "postalCode": "560037",
@@ -18,18 +18,45 @@
   },
   "work": [
     {
+      "company": "AMD Pensando",
+      "position": "SMTS Systest Engineer",
+      "website": "https://www.amd.com/",
+      "startDate": "2021-02-01",
+      "highlights": [
+        "Owner of SONiC SSDK/Leni Pipeline and GPU Operator validation (229 commits in gpu-operator-qa)",
+        "Led SysTest for Goldman Sachs D release enabling micro-segmentation",
+        "Scale automation for Venice/Taormina DSS reducing runtime 10h→4h",
+        "Root-caused SSDK-1993; AATC paper reviewer 2023/2025",
+        "Speaker at iExpo 2025 on GPU/Network Operator"
+      ]
+    },
+    {
       "company": "Cohesity",
       "position": "SDET",
       "website": "https://www.cohesity.com/",
       "startDate": "2019-11-18",
-      "highlights": ["SDET Engineer for Platform Team taking care of Networking, Kernel and System Services","Working with Virtualisation solutions on ESXi, KVM and Hyper-V","Automation in Go"]
+      "highlights": [
+        "SDET Engineer for Platform Team taking care of Networking, Kernel and System Services",
+        "Working with Virtualisation solutions on ESXi, KVM and Hyper-V",
+        "Automation in Go"
+      ]
     },
     {
       "company": "Akamai Technologies",
       "position": "Senior Software Development Engineer in Test",
       "website": "https://www.akamai.com/us/en/products/media-delivery/media-services-live.jsp",
       "startDate": "2014-08-01",
-      "highlights": ["Component level testing and automation for C++/Linux based servers, which power Akamai Media Services Live and On-Demand streaming products.","Automation using Python unittest based framework. Developed simulators for third party components","Qualified multiple features like SSL support with KDC, WebVTT subtitling support, New Streaming Format support like HDS/CMAF", "Continuous Integration setup with Jenkins and Ansible", "Implemented enhancements to CI such as Crash Reporting, Pre Commit Checks with Perforce with Python, Jenkins Pipeline and Consul etc.", "Maintained local build machines for access to most recent code checkins","Redesigned Performance Testing Framework to do Automated Capacity Determination.","Introduced Vagrant based Virtual Environment setup to team.","Helped scale the team with Interviewing and ramp up of new engineers."],
+      "highlights": [
+        "Component level testing and automation for C++/Linux based servers, which power Akamai Media Services Live and On-Demand streaming products.",
+        "Automation using Python unittest based framework. Developed simulators for third party components",
+        "Qualified multiple features like SSL support with KDC, WebVTT subtitling support, New Streaming Format support like HDS/CMAF",
+        "Continuous Integration setup with Jenkins and Ansible",
+        "Implemented enhancements to CI such as Crash Reporting, Pre Commit Checks with Perforce with Python, Jenkins Pipeline and Consul etc.",
+        "Maintained local build machines for access to most recent code checkins",
+        "Redesigned Performance Testing Framework to do Automated Capacity Determination.",
+        "Introduced Vagrant based Virtual Environment setup to team.",
+        "Helped scale the team with Interviewing and ramp up of new engineers."
+      ],
       "endDate": "2019-11-01"
     },
     {
@@ -38,7 +65,14 @@
       "website": "https://www.cisco.com/c/en_in/products/security/adaptive-security-appliance-asa-software/index.html",
       "startDate": "2011-09-01",
       "summary": "",
-      "highlights": ["Tested core firewall features such as NAT, IPv6, Clustering, ACL's, Etherchannel, VLANS, Inspections, VoIP","Test case automation using TCL. Developed testing utilities/tools using Python","Setup VMWare ESX based virtual lab for testing","Qualified ISA (Integrated Security Appliance) Firewall/NAT/Multicast/VPN features","Certified Security Ninja White-belt. Acted as Security Advocate for the product", "Submitted and awarded for multiple entries for TechRadar – Cisco’s internal newsletter for new technologies."],
+      "highlights": [
+        "Tested core firewall features such as NAT, IPv6, Clustering, ACL's, Etherchannel, VLANS, Inspections, VoIP",
+        "Test case automation using TCL. Developed testing utilities/tools using Python",
+        "Setup VMWare ESX based virtual lab for testing",
+        "Qualified ISA (Integrated Security Appliance) Firewall/NAT/Multicast/VPN features",
+        "Certified Security Ninja White-belt. Acted as Security Advocate for the product",
+        "Submitted and awarded for multiple entries for TechRadar – Cisco’s internal newsletter for new technologies."
+      ],
       "endDate": "2014-08-01"
     },
     {
@@ -47,7 +81,14 @@
       "website": "https://www.cisco.com/c/en_in/products/security/web-security-appliance/index.html",
       "startDate": "2008-08-01",
       "summary": "Functional testing for FreeBSD based web proxy appliance",
-      "highlights": ["Tested core HTTP-HTTPS(SSL)-FTP Proxy, Access Policies, Authentication (NTLM/LDAP), Malware Scanning modules, SaaS support, DLP (on box/off box)","Participated in three major releases and multiple maintenance and hot-patch releases","Automated Build Qualification and upgrade testing using Selenium and Python","Thrice Awarded Cisco Achievement Program (CAP) award for excellent performance","Introduced Protocol Robustness testing using Codenomicon Defensics tool. Setup the Virtual appliances lab for testing.","Debugging and reproducing customer reported issues. Providing documentation for handled features and interacting with Sales, Support Engineers for resolving issues."],
+      "highlights": [
+        "Tested core HTTP-HTTPS(SSL)-FTP Proxy, Access Policies, Authentication (NTLM/LDAP), Malware Scanning modules, SaaS support, DLP (on box/off box)",
+        "Participated in three major releases and multiple maintenance and hot-patch releases",
+        "Automated Build Qualification and upgrade testing using Selenium and Python",
+        "Thrice Awarded Cisco Achievement Program (CAP) award for excellent performance",
+        "Introduced Protocol Robustness testing using Codenomicon Defensics tool. Setup the Virtual appliances lab for testing.",
+        "Debugging and reproducing customer reported issues. Providing documentation for handled features and interacting with Sales, Support Engineers for resolving issues."
+      ],
       "endDate": "2011-08-01"
     },
     {
@@ -56,7 +97,9 @@
       "website": "",
       "startDate": "2008-01-01",
       "summary": "",
-      "highlights": ["Developed MATLAB model for a Digital filter for NTSC Audio and Video"],
+      "highlights": [
+        "Developed MATLAB model for a Digital filter for NTSC Audio and Video"
+      ],
       "endDate": "2008-06-01"
     }
   ],
@@ -91,52 +134,103 @@
   ],
   "skills": [
     {
+      "name": "DPU & GPU Infrastructure",
+      "level": "Expert",
+      "keywords": [
+        "SONiC",
+        "SSDK",
+        "GPU Operator",
+        "Leni SSDK",
+        "Rudra Pipeline",
+        "DPU validation"
+      ]
+    },
+    {
+      "name": "System Test & Automation",
+      "level": "Expert",
+      "keywords": [
+        "Python",
+        "Go",
+        "pytest",
+        "scale testing",
+        "CI/CD (Jenkins/Ansible)",
+        "gpu-operator-qa (229 commits)"
+      ]
+    },
+    {
+      "name": "Networking & Infrastructure",
+      "level": "Expert",
+      "keywords": [
+        "TCP/IP",
+        "IPv6",
+        "Kubernetes",
+        "Micro-segmentation",
+        "BFD",
+        "Underlay bringup"
+      ]
+    },
+    {
+      "name": "Previous Domains",
+      "level": "",
+      "keywords": [
+        "Media Streaming (Akamai)",
+        "Web Security (Cisco WSA/ASA)",
+        "Distributed Storage (Cohesity)"
+      ]
+    },
+    {
       "name": "Computer Networking",
       "level": "",
-      "keywords": ["HTTP","TCP/IP","IPv6","VLANs", "Routing", "Switching","VMWare ESX"]
+      "keywords": [
+        "HTTP",
+        "TCP/IP",
+        "IPv6",
+        "VLANs",
+        "Routing",
+        "Switching",
+        "VMWare ESX"
+      ]
     },
     {
       "name": "Programming",
       "level": "",
-      "keywords": ["Proficient: Python","Prior Exp: Unix Shell, Perl"]
-    },
-    {
-      "name": "DevOps",
-      "level": "",
-      "keywords": ["Jenkins", "Ansible", "Vagrant", "Basics of AWS, Docker & k8s"]
+      "keywords": [
+        "Proficient: Python",
+        "Prior Exp: Unix Shell, Perl"
+      ]
     }
   ],
-  "projects": [{
-    "name": "Cohesity Platform Team SDET",
-    "startDate": "2019-12-01",
-    "summary": "Working as SDET in core Infra/Platform team, taking care of feature/release qualifications on Virtual Editions, Maintaining Nightly Runs",
-    "url": "https://www.cohesity.com/"
-  },  
-  {
-    "name": "POC Validation for Virtual Switch Tagging Support for VE Deployment",
-    "startDate": "2019-12-01",
-    "endDate": "2020-01-01",
-    "summary": "Validated Cohesity Virtual Edition working in VST topology where ESX DVS does the VLAN tagging and untagging. "
-  },    
-  {
-    "name": "Qualification of 4K VLAN Suppport",
-    "startDate": "2020-02-01",
-    "endDate": "2020-04-01",
-    "summary": "Qualified the networking enhancement which removed the limit on the VLANS supported on Cohesity platform from previous 128."
-  },  
+  "projects": [
+    {
+      "name": "Cohesity Platform Team SDET",
+      "startDate": "2019-12-01",
+      "summary": "Working as SDET in core Infra/Platform team, taking care of feature/release qualifications on Virtual Editions, Maintaining Nightly Runs",
+      "url": "https://www.cohesity.com/"
+    },
+    {
+      "name": "POC Validation for Virtual Switch Tagging Support for VE Deployment",
+      "startDate": "2019-12-01",
+      "endDate": "2020-01-01",
+      "summary": "Validated Cohesity Virtual Edition working in VST topology where ESX DVS does the VLAN tagging and untagging. "
+    },
+    {
+      "name": "Qualification of 4K VLAN Suppport",
+      "startDate": "2020-02-01",
+      "endDate": "2020-04-01",
+      "summary": "Qualified the networking enhancement which removed the limit on the VLANS supported on Cohesity platform from previous 128."
+    },
     {
       "name": "Automation for OVN Controller",
       "startDate": "2020-05-01",
       "summary": "Open vSwitch (OVS) is used to provide virtual networking for running Apps on Cohesity platform. Automating the OVN Controller related tests in Go."
     },
-
     {
       "name": "Automated Capacity Determination using Dynamic Load Control",
       "startDate": "2018-01-01",
       "summary": "Developed a generic Python based framework to automatically discover the software capacity by adjusting the load on the machine (on basis of monitored metrics) given the limiting values for various parameters like CPU, RSS, request latency etc.",
       "url": "",
       "endDate": "2018-06-01"
-    },   
+    },
     {
       "name": "CI Crash Reporting",
       "startDate": "2016-01-01",
@@ -144,7 +238,6 @@
       "summary": "Added crash reporting functionality to the Jenkins based Continous Integration system which gives information about crashes happening in CI along with relevant information to help in debug and fix the issue. Developed this using linux kernel's 'core_pattern' functionality in combination with a data collector script.",
       "url": ""
     },
-
     {
       "name": "Pre-Submit Checks with Perforce and Jenkins",
       "startDate": "2016-08-01",
@@ -158,7 +251,8 @@
       "endDate": "2019-11-15",
       "summary": "Generated and reported code coverage for C++ based software with lcov instrumentation and gcov frontend. Worked with Akamai's internal build system to instrument the binary and solved various challenges associated with proper instrumented compilation and reporting of coverage. Developed better understanding of linkers and loaders as part of this project.",
       "url": ""
-    },   {
+    },
+    {
       "name": "MSL 4: Low Latency Live Streaming",
       "startDate": "2015-01-01",
       "endDate": "2019-11-15",
@@ -171,8 +265,7 @@
       "endDate": "2019-11-15",
       "summary": "The MSL4 Live-to-VoD feature enables customers to convert live streams to video-on-demand assets for HLS and DASH. I worked as SDET engineer for the core features which involved indexing the HLS and DASH playlists and saving it on interval key-value store. I wrote parsing utilities for these protocols (by utilizing open source libraries) as well as implemented a key-value store simulator using Python PickleDB library.",
       "url": "https://learn.akamai.com/en-us/webhelp/media-services-live/media-services-live-ingest-users-guide-v4/GUID-4B33E5B0-2C73-4795-B49A-83E68CA540D7.html"
-    }, 
-
+    },
     {
       "name": "SDET Owner for USS VOD Translator",
       "startDate": "2015-01-01",
